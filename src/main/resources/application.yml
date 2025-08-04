@@ -1,0 +1,55 @@
+jwt:
+<<<<<<< HEAD
+  secret: '[a-zA-Z0-9._]^+$Guidelines89797987forAlphabeticalArrNumeralandOtherSymbol$'
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+
+
+
+server:
+  port: 8081
+#  error:
+#    whitelabel:
+#      enabled: false
+=======
+  secret: "[a-zA-Z0-9._]^+$Guidelines89797987forAlphabeticalArraNumeralsandOtherSymbo$"
+
+
+server:
+  port: 8080
+>>>>>>> 7e754902f452d76d030b2750c8f53960598fa674
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/supportportal
+<<<<<<< HEAD
+    password: root
+    username: root
+
+=======
+    username: root
+    password: root
+>>>>>>> 7e754902f452d76d030b2750c8f53960598fa674
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+<<<<<<< HEAD
+#  mvc:
+#    web:
+#      resources:
+#        add-mappings: false
+
+
+=======
+
+# mvc:
+#  throw-exception-if-no-found: true
+# resource:
+# add-mapping: false
+>>>>>>> 7e754902f452d76d030b2750c8f53960598fa674
